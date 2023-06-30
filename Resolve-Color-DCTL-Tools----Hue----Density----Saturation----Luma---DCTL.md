@@ -1,5 +1,7 @@
 # ColorTwist - Color DCTLs - Hue / Density / Saturation / Luma Tools
 
+![ColorShift DCTL](https://nxcolor.com/wp-content/uploads/2023/05/Color-Twist-Logo-V2.png)
+
 ColorTwist is an impressive collection of four expertly crafted Color Shifting DCTLs that empower you to effortlessly attain captivating artistic styles and simulate cinematic experiences by adjusting Hue, Saturation, Luminance, and Density in your video footage.
 Whether you possess advanced color grading skills or are a filmmaker seeking to enhance your videos with a distinctive flair, ColorTwist offers a diverse selection of adaptable and user-friendly tools that facilitate the realization of your creative vision.
 Moreover, a notable advantage of these tools is their keyframe capability, enabling you to animate various color corrections, special effects, and music video effects with ease.
